@@ -1,43 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <meta name="description" content="Login or join TFR Nation — member rates, exclusive experiences and more.">
+    <meta name="theme-color" content="#0a0a0d">
+    <title>Login / Join — TFR Nation</title>
+    <link rel="icon" href="./icons/login_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./index.css">
-    <link href="https://fonts.googleapis.com/css2?family=Iansui&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+CA&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./index2.css">
+    <script>
+        try {
+            var savedTheme = localStorage.getItem("tfr-theme");
+            if (savedTheme === "light" || savedTheme === "dark") {
+                document.documentElement.setAttribute("data-theme", savedTheme);
+            } else {
+                document.documentElement.setAttribute("data-theme", window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+            }
+        } catch (error) {
+            document.documentElement.setAttribute("data-theme", "dark");
+        }
+    </script>
 </head>
 <body>
-    <div class="login-container signup-login">
-        <div class="login-form">
-            <h2>LOGIN / join</h2>
-            <div class="login-content">
-                <div class="tabs2 tabs">
-                    <a href="#mobile" clas="active">MOBILE NUMBER</a>
-                    <a href="#e-mail">E-MAIL ADDRESS</a>
-                    <a href="#password">PASSWORD</a>
-                </div>
-                <div class="tabs-content" id="mobile">
-                    <input type="text"  id="number" placeholder="enter your mobile number">
-                    
-                </div>
-                <div class="tabs-content" id="e-mail">
-                    <input type="email"  id="email" placeholder="enter your email">
-                </div>
-                 <div class="tabs-content" id="password">
-                    <input type="password"  id="pass_word" placeholder="Password">
-                </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+        <div class="shell header-inner">
+            <a class="brand" href="index.html" aria-label="TFR Nation home">
+                <span class="brand-mark"><img src="./icons/minimalist-fork-spoon-cutlery-with-ribbon-premium-restaurant-vintage-logo-design-template_92753-29543.avif" alt=""></span>
+                <span class="brand-text">TFR<span>Nation</span></span>
+            </a>
+            <div class="header-actions">
+                <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme" aria-pressed="false">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+                </button>
+                <a href="index.html" class="btn btn-ghost btn-sm">Back to home</a>
             </div>
-            <div class="check">
-               <input type="checkbox" id="checked">
-               <p>By continuing you agree to our <span class="login-span">Terms of Use </span>and<span class="login-span">  Privacy Policy</span></p>
-            </div>
-            <button class="continue-btn">CONTINUE</button>
         </div>
-    </div>
-     <div class="login-close">
-        <a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a>
-    </div>
-    </div>
+    </header>
+
+    <main id="main">
+        <section class="auth">
+            <div class="shell">
+                <div class="auth-shell auth--login">
+                    <aside class="auth-aside">
+                        <div class="auth-aside-media" aria-hidden="true"></div>
+                        <span class="hero-eyebrow"><span class="dot"></span> Member access</span>
+                        <h2>Welcome back to <span class="gradient-text">TFR Nation</span></h2>
+                        <p>Sign in to unlock member rates, saved experiences and a faster way to book every stay.</p>
+                        <div class="auth-perks">
+                            <span class="auth-perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg> Exclusive member-only rates</span>
+                            <span class="auth-perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg> Priority reservations</span>
+                            <span class="auth-perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg> Earn &amp; redeem NeuCoins</span>
+                        </div>
+                    </aside>
+
+                    <div class="auth-panel" data-auth-card>
+                        <div class="auth-panel-top">
+                            <div>
+                                <h2>Login / Join</h2>
+                                <p class="auth-sub">Choose how you would like to continue.</p>
+                            </div>
+                            <a href="index.html" class="booking-close" aria-label="Close and return home">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+                            </a>
+                        </div>
+
+                        <form data-auth-form="login" novalidate>
+                            <div class="auth-tabs" data-tabs role="tablist" aria-label="Login method">
+                                <button type="button" class="tab-btn active" data-tab="mobile" role="tab" aria-selected="true">Mobile number</button>
+                                <button type="button" class="tab-btn" data-tab="email" role="tab" aria-selected="false">E-mail</button>
+                                <button type="button" class="tab-btn" data-tab="password" role="tab" aria-selected="false">Password</button>
+                            </div>
+
+                            <div class="tab-panel active" data-panel="mobile" role="tabpanel">
+                                <div class="field">
+                                    <input type="tel" id="number" name="number" placeholder=" " autocomplete="tel" inputmode="tel" required>
+                                    <label for="number">Enter your mobile number</label>
+                                    <span class="field-error">Enter a valid mobile number.</span>
+                                </div>
+                            </div>
+                            <div class="tab-panel" data-panel="email" role="tabpanel">
+                                <div class="field">
+                                    <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required>
+                                    <label for="email">Enter your email</label>
+                                    <span class="field-error">Enter a valid email address.</span>
+                                </div>
+                            </div>
+                            <div class="tab-panel" data-panel="password" role="tabpanel">
+                                <div class="field">
+                                    <input type="password" id="pass_word" name="password" placeholder=" " autocomplete="current-password" required>
+                                    <label for="pass_word">Password</label>
+                                    <span class="field-error">Password must be at least 6 characters.</span>
+                                </div>
+                            </div>
+
+                            <label class="checkrow" for="checked">
+                                <input type="checkbox" id="checked">
+                                <span>By continuing you agree to our <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.</span>
+                            </label>
+
+                            <button type="submit" class="btn btn-primary btn-block btn-lg">Continue
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                            </button>
+
+                            <p class="auth-foot">Not a member yet? <a href="signup1.html">Create an account</a></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="to-top" type="button" data-to-top aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script src="./main.js" defer></script>
 </body>
 </html>
